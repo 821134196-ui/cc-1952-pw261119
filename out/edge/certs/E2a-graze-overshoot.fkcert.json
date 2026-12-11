@@ -1,0 +1,64 @@
+{
+  "format": "fkpp-crossing-cert",
+  "schema_version": "1.0",
+  "cert_id": "EDGE-E2A-GRAZE-OVERSHOOT",
+  "probe_id": "E2a-graze-overshoot",
+  "probe_line": {
+    "id": "E2a-graze-overshoot",
+    "parameterization": "arc_length",
+    "coordinate_unit": "unit-interval",
+    "coordinates": [
+      "0",
+      "0.125",
+      "0.25",
+      "0.375",
+      "0.5",
+      "0.625",
+      "0.75",
+      "0.875",
+      "1"
+    ],
+    "values": [
+      "0.1",
+      "0.2",
+      "0.4",
+      "0.499999999999",
+      "0.500000000001",
+      "0.499999999999",
+      "0.4",
+      "0.2",
+      "0.1"
+    ]
+  },
+  "interpolation": {
+    "spec": "piecewise-linear-v1",
+    "piecewise": true,
+    "rule": "On each closed interval [x_i,x_{i+1}], f(x)=v_i+(v_{i+1}-v_i)*(x-x_i)/(x_{i+1}-x_i); level set {x:f(x)=theta}; consecutive samples equal to theta form closed plateau components.",
+    "arithmetic": "exact decimal/rational recomputation in the verifier"
+  },
+  "metric": {
+    "name": "edge-fixture",
+    "version": "v1",
+    "threshold": "0.5",
+    "threshold_encoding": "decimal-exact-string",
+    "adjudication": "certificate-embedded-threshold-pinned"
+  },
+  "enclosures": [
+    {
+      "id": "C1",
+      "lo": "0.437500000000000000",
+      "hi": "0.437500000000000000"
+    },
+    {
+      "id": "C2",
+      "lo": "0.562500000000000000",
+      "hi": "0.562500000000000000"
+    }
+  ],
+  "claim": {
+    "scope": "discrete-interpolation-only",
+    "continuous_pde_guarantee": false,
+    "statement": "This certificate encloses threshold intersections of the declared piecewise-linear interpolation of the encoded discrete samples only. It is NOT an error bound or accuracy guarantee for the solution of the continuous Fisher-KPP partial differential equation."
+  },
+  "checksum": "f326f4257f636852c85d00398b976a79d3b628eacea87714e743f75fcaf39113"
+}

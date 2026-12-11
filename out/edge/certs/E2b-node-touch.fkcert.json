@@ -1,0 +1,51 @@
+{
+  "format": "fkpp-crossing-cert",
+  "schema_version": "1.0",
+  "cert_id": "EDGE-E2B-NODE-TOUCH",
+  "probe_id": "E2b-node-touch",
+  "probe_line": {
+    "id": "E2b-node-touch",
+    "parameterization": "arc_length",
+    "coordinate_unit": "unit-interval",
+    "coordinates": [
+      "0",
+      "0.25",
+      "0.5",
+      "0.75",
+      "1"
+    ],
+    "values": [
+      "0.1",
+      "0.4",
+      "0.5",
+      "0.4",
+      "0.1"
+    ]
+  },
+  "interpolation": {
+    "spec": "piecewise-linear-v1",
+    "piecewise": true,
+    "rule": "On each closed interval [x_i,x_{i+1}], f(x)=v_i+(v_{i+1}-v_i)*(x-x_i)/(x_{i+1}-x_i); level set {x:f(x)=theta}; consecutive samples equal to theta form closed plateau components.",
+    "arithmetic": "exact decimal/rational recomputation in the verifier"
+  },
+  "metric": {
+    "name": "edge-fixture",
+    "version": "v1",
+    "threshold": "0.5",
+    "threshold_encoding": "decimal-exact-string",
+    "adjudication": "certificate-embedded-threshold-pinned"
+  },
+  "enclosures": [
+    {
+      "id": "C1",
+      "lo": "0.500000000000000000",
+      "hi": "0.500000000000000000"
+    }
+  ],
+  "claim": {
+    "scope": "discrete-interpolation-only",
+    "continuous_pde_guarantee": false,
+    "statement": "This certificate encloses threshold intersections of the declared piecewise-linear interpolation of the encoded discrete samples only. It is NOT an error bound or accuracy guarantee for the solution of the continuous Fisher-KPP partial differential equation."
+  },
+  "checksum": "2a45ea5017cec7aa5b1cb5e3cd4efaaf0c6e382241c0b388e17f46b348de3c1c"
+}

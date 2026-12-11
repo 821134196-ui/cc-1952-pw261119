@@ -1,0 +1,18 @@
+{
+  "registry": "fkpp-metric-registry",
+  "current": "v2",
+  "versions": {
+    "v1": {
+      "name": "pool-concentration",
+      "threshold": "0.5",
+      "encoding": "decimal-exact-string",
+      "note": "Legacy definition retained so the registry can cross-check old v1 certificates; adjudication still uses each certificate's embedded threshold."
+    },
+    "v2": {
+      "name": "pool-concentration",
+      "threshold": "0.7",
+      "encoding": "decimal-exact-string",
+      "note": "Online metric re-calibrated: the stay-pool threshold moves from 0.5 to 0.7 for NEW certificates only."
+    }
+  }
+}

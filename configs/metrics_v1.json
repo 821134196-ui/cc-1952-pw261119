@@ -1,0 +1,12 @@
+{
+  "registry": "fkpp-metric-registry",
+  "current": "v1",
+  "versions": {
+    "v1": {
+      "name": "pool-concentration",
+      "threshold": "0.5",
+      "encoding": "decimal-exact-string",
+      "note": "Initial online metric definition. Certificates issued under v1 embed this threshold and stay adjudicated at 0.5 forever."
+    }
+  }
+}

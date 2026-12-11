@@ -1,0 +1,12 @@
+{
+  "registry": "fkpp-metric-registry",
+  "current": "v2",
+  "versions": {
+    "v2": {
+      "name": "pool-concentration",
+      "threshold": "0.7",
+      "encoding": "decimal-exact-string",
+      "note": "Rolled-forward registry that no longer carries the retired v1 entry. The verifier must still adjudicate old v1 certificates under their EMBEDDED 0.5 threshold (version pinning); unknown versions are not rejected."
+    }
+  }
+}

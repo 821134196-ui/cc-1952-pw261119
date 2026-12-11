@@ -1,0 +1,50 @@
+{
+  "run_id": "fkpp-flagship-1024-v1",
+  "grid": {
+    "nx": 1024,
+    "ny": 1024,
+    "hx": 1.0,
+    "hy": 1.0,
+    "comment": "Flagship grid: exactly 1,048,576 node points."
+  },
+  "pde": {
+    "equation": "u_t = D*(u_xx + u_yy) + r*u*(1-u)",
+    "scheme": "explicit five-point finite difference + forward Euler, Neumann zero-flux",
+    "D": 0.2,
+    "r": 0.05,
+    "cfl_safety": 0.5,
+    "steps": 1280,
+    "comment": "stability dt limit = 1/(2D(1/hx^2+1/hy^2)) = 1.25; dt = 0.625; final T = 800."
+  },
+  "initial": {
+    "kind": "smooth-radial-holding-pool",
+    "cx": 512.0,
+    "cy": 512.0,
+    "radius": 140.0,
+    "width": 24.0,
+    "amplitude": 0.95,
+    "background": 0.0
+  },
+  "metric": {
+    "name": "pool-concentration",
+    "version": "v1",
+    "threshold": "0.5",
+    "encoding": "decimal-exact-string embedded in every certificate"
+  },
+  "records": {
+    "rounding_shadow": true,
+    "refinement": "coarse-half",
+    "enabled": true
+  },
+  "probes": [
+    { "id": "H-row-256", "kind": "horizontal", "row": 256 },
+    { "id": "H-row-384", "kind": "horizontal", "row": 384 },
+    { "id": "H-row-512", "kind": "horizontal", "row": 512 },
+    { "id": "H-row-640", "kind": "horizontal", "row": 640 },
+    { "id": "H-row-768", "kind": "horizontal", "row": 768 },
+    { "id": "H-row-896", "kind": "horizontal", "row": 896 },
+    { "id": "V-col-256", "kind": "vertical", "col": 256 },
+    { "id": "V-col-512", "kind": "vertical", "col": 512 },
+    { "id": "V-col-768", "kind": "vertical", "col": 768 }
+  ]
+}

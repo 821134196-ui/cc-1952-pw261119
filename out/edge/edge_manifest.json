@@ -1,0 +1,55 @@
+{
+  "manifest": "edge-case-fixtures",
+  "generated_utc": "2026-12-11T07:15:04Z",
+  "contract": "FK-CERT/1 piecewise-linear-v1; expected values independently recomputable with exact fractions",
+  "fixtures": [
+    {
+      "probe_id": "E1-plateau",
+      "cert_id": "EDGE-E1-PLATEAU",
+      "certificate_file": "out/edge/certs/E1-plateau.fkcert.json",
+      "expected_kind": "threshold-plateau",
+      "expected_lo": "0.300000000000000000",
+      "expected_hi": "0.600000000000000000"
+    },
+    {
+      "probe_id": "E2a-graze-overshoot",
+      "cert_id": "EDGE-E2A-GRAZE-OVERSHOOT",
+      "certificate_file": "out/edge/certs/E2a-graze-overshoot.fkcert.json",
+      "expected_kind": "interior-crossing",
+      "expected_lo": "0.437500000000000000",
+      "expected_hi": "0.562500000000000000"
+    },
+    {
+      "probe_id": "E2b-node-touch",
+      "cert_id": "EDGE-E2B-NODE-TOUCH",
+      "certificate_file": "out/edge/certs/E2b-node-touch.fkcert.json",
+      "expected_kind": "node-touch",
+      "expected_lo": "0.500000000000000000",
+      "expected_hi": "0.500000000000000000"
+    },
+    {
+      "probe_id": "E3-coincident-row-511",
+      "cert_id": "EDGE-E3-COINCIDENT-ROW-511",
+      "certificate_file": "out/edge/certs/E3-coincident-row-511.fkcert.json",
+      "expected_kind": "node-touch",
+      "expected_lo": "4.000000000000000000",
+      "expected_hi": "4.000000000000000000"
+    },
+    {
+      "probe_id": "E3-coincident-row-512",
+      "cert_id": "EDGE-E3-COINCIDENT-ROW-512",
+      "certificate_file": "out/edge/certs/E3-coincident-row-512.fkcert.json",
+      "expected_kind": "node-touch",
+      "expected_lo": "4.000000000000000000",
+      "expected_hi": "4.000000000000000000"
+    },
+    {
+      "probe_id": "E4-negative-zero-boundary",
+      "cert_id": "EDGE-E4-NEGATIVE-ZERO",
+      "certificate_file": "out/edge/certs/E4-negative-zero-boundary.fkcert.json",
+      "expected_kind": "interior-crossing",
+      "expected_lo": "0.625000000000000000",
+      "expected_hi": "0.625000000000000000"
+    }
+  ]
+}

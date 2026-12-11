@@ -1,0 +1,310 @@
+{
+  "tool": "fkpp_solve",
+  "command": "run",
+  "run_id": "fkpp-flagship-1024-v1",
+  "generated_utc": "2026-12-11T07:15:26Z",
+  "config_path": "/workspace/configs/flagship_1024.json",
+  "grid": {
+    "nx": 1024,
+    "ny": 1024,
+    "grid_points": 1048576,
+    "hx": 1,
+    "hy": 1
+  },
+  "pde": {
+    "equation": "u_t = D*(u_xx+u_yy) + r*u*(1-u)",
+    "scheme": "explicit five-point finite difference + forward Euler",
+    "boundary": "zero-flux Neumann",
+    "D": 0.20000000000000001,
+    "r": 0.050000000000000003,
+    "cfl_safety": 0.5,
+    "stability_dt_limit": 1.25,
+    "dt": 0.625,
+    "steps": 1280,
+    "final_time": 800
+  },
+  "initial_condition": {
+    "kind": "smooth-radial-pool",
+    "cx": 512,
+    "cy": 512,
+    "radius": 140,
+    "width": 24,
+    "amplitude": 0.94999999999999996,
+    "background": 0
+  },
+  "metric": {
+    "name": "pool-concentration",
+    "version": "v1",
+    "threshold": "0.5",
+    "adjudication": "certificate-embedded-threshold-pinned"
+  },
+  "jobs": 2,
+  "wall_seconds": {
+    "double_integration_seconds": 3.115546014,
+    "rounding_shadow_seconds": 7.5477352409999998,
+    "coarse_refinement_seconds": 0.133388013,
+    "issuance_seconds": 0.13493464699999999
+  },
+  "resources": {
+    "peak_rss_bytes": 54546432,
+    "peak_rss_mib": 52.01953125,
+    "current_rss_bytes": 25116672,
+    "limit_mib": 520,
+    "within_520_mib": true
+  },
+  "self_verification": {
+    "engine": "rational",
+    "accepted": 9,
+    "rejected": 0,
+    "verdicts": [
+      {
+        "probe_id": "H-row-256",
+        "status": "accepted"
+      },
+      {
+        "probe_id": "H-row-384",
+        "status": "accepted"
+      },
+      {
+        "probe_id": "H-row-512",
+        "status": "accepted"
+      },
+      {
+        "probe_id": "H-row-640",
+        "status": "accepted"
+      },
+      {
+        "probe_id": "H-row-768",
+        "status": "accepted"
+      },
+      {
+        "probe_id": "H-row-896",
+        "status": "accepted"
+      },
+      {
+        "probe_id": "V-col-256",
+        "status": "accepted"
+      },
+      {
+        "probe_id": "V-col-512",
+        "status": "accepted"
+      },
+      {
+        "probe_id": "V-col-768",
+        "status": "accepted"
+      }
+    ]
+  },
+  "probes": [
+    {
+      "probe_id": "H-row-256",
+      "kind": "horizontal",
+      "line_index": 256,
+      "sample_count": 1024,
+      "certificate": "/workspace/out/flagship/certs/H-row-256.fkcert.json",
+      "crossings": [
+        {
+          "kind": "interior-crossing",
+          "lo": "382.158120200662445307",
+          "hi": "382.158120200662445308",
+          "first_sample_index": 382,
+          "last_sample_index": 383
+        },
+        {
+          "kind": "interior-crossing",
+          "lo": "641.841879799337554692",
+          "hi": "641.841879799337554693",
+          "first_sample_index": 641,
+          "last_sample_index": 642
+        }
+      ],
+      "crossing_count": 2
+    },
+    {
+      "probe_id": "H-row-384",
+      "kind": "horizontal",
+      "line_index": 384,
+      "sample_count": 1024,
+      "certificate": "/workspace/out/flagship/certs/H-row-384.fkcert.json",
+      "crossings": [
+        {
+          "kind": "interior-crossing",
+          "lo": "255.064973877201095508",
+          "hi": "255.064973877201095509",
+          "first_sample_index": 255,
+          "last_sample_index": 256
+        },
+        {
+          "kind": "interior-crossing",
+          "lo": "768.935026122798904491",
+          "hi": "768.935026122798904492",
+          "first_sample_index": 768,
+          "last_sample_index": 769
+        }
+      ],
+      "crossing_count": 2
+    },
+    {
+      "probe_id": "H-row-512",
+      "kind": "horizontal",
+      "line_index": 512,
+      "sample_count": 1024,
+      "certificate": "/workspace/out/flagship/certs/H-row-512.fkcert.json",
+      "crossings": [
+        {
+          "kind": "interior-crossing",
+          "lo": "224.559421867035531998",
+          "hi": "224.559421867035531999",
+          "first_sample_index": 224,
+          "last_sample_index": 225
+        },
+        {
+          "kind": "interior-crossing",
+          "lo": "799.440578132964468001",
+          "hi": "799.440578132964468002",
+          "first_sample_index": 799,
+          "last_sample_index": 800
+        }
+      ],
+      "crossing_count": 2
+    },
+    {
+      "probe_id": "H-row-640",
+      "kind": "horizontal",
+      "line_index": 640,
+      "sample_count": 1024,
+      "certificate": "/workspace/out/flagship/certs/H-row-640.fkcert.json",
+      "crossings": [
+        {
+          "kind": "interior-crossing",
+          "lo": "255.064973877201095508",
+          "hi": "255.064973877201095509",
+          "first_sample_index": 255,
+          "last_sample_index": 256
+        },
+        {
+          "kind": "interior-crossing",
+          "lo": "768.935026122798904491",
+          "hi": "768.935026122798904492",
+          "first_sample_index": 768,
+          "last_sample_index": 769
+        }
+      ],
+      "crossing_count": 2
+    },
+    {
+      "probe_id": "H-row-768",
+      "kind": "horizontal",
+      "line_index": 768,
+      "sample_count": 1024,
+      "certificate": "/workspace/out/flagship/certs/H-row-768.fkcert.json",
+      "crossings": [
+        {
+          "kind": "interior-crossing",
+          "lo": "382.158120200662445307",
+          "hi": "382.158120200662445308",
+          "first_sample_index": 382,
+          "last_sample_index": 383
+        },
+        {
+          "kind": "interior-crossing",
+          "lo": "641.841879799337554692",
+          "hi": "641.841879799337554693",
+          "first_sample_index": 641,
+          "last_sample_index": 642
+        }
+      ],
+      "crossing_count": 2
+    },
+    {
+      "probe_id": "H-row-896",
+      "kind": "horizontal",
+      "line_index": 896,
+      "sample_count": 1024,
+      "certificate": "/workspace/out/flagship/certs/H-row-896.fkcert.json",
+      "crossings": [],
+      "crossing_count": 0
+    },
+    {
+      "probe_id": "V-col-256",
+      "kind": "vertical",
+      "line_index": 256,
+      "sample_count": 1024,
+      "certificate": "/workspace/out/flagship/certs/V-col-256.fkcert.json",
+      "crossings": [
+        {
+          "kind": "interior-crossing",
+          "lo": "382.158120200662445307",
+          "hi": "382.158120200662445308",
+          "first_sample_index": 382,
+          "last_sample_index": 383
+        },
+        {
+          "kind": "interior-crossing",
+          "lo": "641.841879799337554692",
+          "hi": "641.841879799337554693",
+          "first_sample_index": 641,
+          "last_sample_index": 642
+        }
+      ],
+      "crossing_count": 2
+    },
+    {
+      "probe_id": "V-col-512",
+      "kind": "vertical",
+      "line_index": 512,
+      "sample_count": 1024,
+      "certificate": "/workspace/out/flagship/certs/V-col-512.fkcert.json",
+      "crossings": [
+        {
+          "kind": "interior-crossing",
+          "lo": "224.559421867035531998",
+          "hi": "224.559421867035531999",
+          "first_sample_index": 224,
+          "last_sample_index": 225
+        },
+        {
+          "kind": "interior-crossing",
+          "lo": "799.440578132964468001",
+          "hi": "799.440578132964468002",
+          "first_sample_index": 799,
+          "last_sample_index": 800
+        }
+      ],
+      "crossing_count": 2
+    },
+    {
+      "probe_id": "V-col-768",
+      "kind": "vertical",
+      "line_index": 768,
+      "sample_count": 1024,
+      "certificate": "/workspace/out/flagship/certs/V-col-768.fkcert.json",
+      "crossings": [
+        {
+          "kind": "interior-crossing",
+          "lo": "382.158120200662445307",
+          "hi": "382.158120200662445308",
+          "first_sample_index": 382,
+          "last_sample_index": 383
+        },
+        {
+          "kind": "interior-crossing",
+          "lo": "641.841879799337554692",
+          "hi": "641.841879799337554693",
+          "first_sample_index": 641,
+          "last_sample_index": 642
+        }
+      ],
+      "crossing_count": 2
+    }
+  ],
+  "outputs": {
+    "cert_dir": "/workspace/out/flagship/certs",
+    "bundle": "/workspace/out/flagship/certs/certs.fkcb",
+    "jsonl": "/workspace/out/flagship/certs/certificates.jsonl",
+    "discretization_record": "/workspace/out/flagship/records/discretization_error.json",
+    "rounding_record": "/workspace/out/flagship/records/rounding_error.json",
+    "issuance_selfcheck": "/workspace/out/flagship/records/issuance_selfcheck.json"
+  },
+  "claim_scope": "discrete-piecewise-linear-interpolation-only; NOT a guarantee for the continuous Fisher-KPP PDE solution"
+}

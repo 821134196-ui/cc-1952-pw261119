@@ -1,0 +1,299 @@
+{
+  "record": "rounding-error",
+  "generated_utc": "2026-12-11T07:15:18Z",
+  "scope": "numerical-rounding-diagnostic-for-this-solver-run-only",
+  "continuous_pde_guarantee": false,
+  "method": {
+    "method": "paired integration of the identical explicit scheme in IEEE-754 double (53-bit mantissa) and long double (80-bit extended, 64-bit mantissa); same grid, coefficients, dt, step count and initial condition; plus directed-rounding interval recomputation of the emitted PL enclosures.",
+    "encoding": "probe samples are encoded as %.17g decimal tokens (round-trip double spelling)"
+  },
+  "shadow_wall_seconds": 7.5477352409999998,
+  "global_double_vs_longdouble_max_abs": 1.7755436877708863e-15,
+  "global_double_vs_longdouble_rms": 3.8472253715852416e-16,
+  "directed_components_checked": 16,
+  "directed_mismatches": 0,
+  "worst_directed_outward_slack_abs": 3.3306690738754696e-16,
+  "directed_comparison": "raw long-double directed box vs directed-parsed one-ulp-widened p=40 exact-Rat outward refinement; containment is sound",
+  "per_probe": [
+    {
+      "probe_id": "H-row-256",
+      "double_vs_longdouble_max_abs": 1.4322310698533514e-16,
+      "double_vs_longdouble_mean_abs": 1.1826267569326527e-17,
+      "directed_crosscheck": [
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "382.158120200662445307",
+          "rational_hi": "382.158120200662445308",
+          "directed_lo": "382.15812020066245",
+          "directed_hi": "382.15812020066245",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "382.1581202006624453075618723033675596973301",
+          "cross_reference_hi": "382.1581202006624453075618723033675596973302",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 1.1102230246251565e-16,
+          "upper_outward_slack": 1.3877787807814457e-16
+        },
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "641.841879799337554692",
+          "rational_hi": "641.841879799337554693",
+          "directed_lo": "641.84187979933755",
+          "directed_hi": "641.84187979933756",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "641.8418797993375546924381276966324403026698",
+          "cross_reference_hi": "641.8418797993375546924381276966324403026699",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 3.3306690738754696e-16,
+          "upper_outward_slack": 2.7755575615628914e-16
+        }
+      ],
+      "directed_consistent": true
+    },
+    {
+      "probe_id": "H-row-384",
+      "double_vs_longdouble_max_abs": 9.4265957886752183e-16,
+      "double_vs_longdouble_mean_abs": 6.7912184484132328e-17,
+      "directed_crosscheck": [
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "255.064973877201095508",
+          "rational_hi": "255.064973877201095509",
+          "directed_lo": "255.0649738772011",
+          "directed_hi": "255.0649738772011",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "255.0649738772010955087389594315324266410790",
+          "cross_reference_hi": "255.0649738772010955087389594315324266410791",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 5.5511151231257827e-17,
+          "upper_outward_slack": 5.5511151231257827e-17
+        },
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "768.935026122798904491",
+          "rational_hi": "768.935026122798904492",
+          "directed_lo": "768.9350261227989",
+          "directed_hi": "768.9350261227989",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "768.9350261227989044912610405684675733589209",
+          "cross_reference_hi": "768.9350261227989044912610405684675733589210",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 3.3306690738754696e-16,
+          "upper_outward_slack": 3.3306690738754696e-16
+        }
+      ],
+      "directed_consistent": true
+    },
+    {
+      "probe_id": "H-row-512",
+      "double_vs_longdouble_max_abs": 1.7755436877708863e-15,
+      "double_vs_longdouble_mean_abs": 4.5894000576605347e-16,
+      "directed_crosscheck": [
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "224.559421867035531998",
+          "rational_hi": "224.559421867035531999",
+          "directed_lo": "224.55942186703553",
+          "directed_hi": "224.55942186703553",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "224.5594218670355319983067768086347186880568",
+          "cross_reference_hi": "224.5594218670355319983067768086347186880569",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 8.3266726846886741e-17,
+          "upper_outward_slack": 6.9388939039072284e-17
+        },
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "799.440578132964468001",
+          "rational_hi": "799.440578132964468002",
+          "directed_lo": "799.44057813296447",
+          "directed_hi": "799.44057813296447",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "799.4405781329644680016932231913652813119431",
+          "cross_reference_hi": "799.4405781329644680016932231913652813119432",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 2.7755575615628914e-16,
+          "upper_outward_slack": 2.7755575615628914e-16
+        }
+      ],
+      "directed_consistent": true
+    },
+    {
+      "probe_id": "H-row-640",
+      "double_vs_longdouble_max_abs": 9.4265957886752183e-16,
+      "double_vs_longdouble_mean_abs": 6.7912184484132328e-17,
+      "directed_crosscheck": [
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "255.064973877201095508",
+          "rational_hi": "255.064973877201095509",
+          "directed_lo": "255.0649738772011",
+          "directed_hi": "255.0649738772011",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "255.0649738772010955087389594315324266410790",
+          "cross_reference_hi": "255.0649738772010955087389594315324266410791",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 5.5511151231257827e-17,
+          "upper_outward_slack": 5.5511151231257827e-17
+        },
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "768.935026122798904491",
+          "rational_hi": "768.935026122798904492",
+          "directed_lo": "768.9350261227989",
+          "directed_hi": "768.9350261227989",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "768.9350261227989044912610405684675733589209",
+          "cross_reference_hi": "768.9350261227989044912610405684675733589210",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 3.3306690738754696e-16,
+          "upper_outward_slack": 3.3306690738754696e-16
+        }
+      ],
+      "directed_consistent": true
+    },
+    {
+      "probe_id": "H-row-768",
+      "double_vs_longdouble_max_abs": 1.4322310698533514e-16,
+      "double_vs_longdouble_mean_abs": 1.1826267569326527e-17,
+      "directed_crosscheck": [
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "382.158120200662445307",
+          "rational_hi": "382.158120200662445308",
+          "directed_lo": "382.15812020066245",
+          "directed_hi": "382.15812020066245",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "382.1581202006624453075618723033675596973301",
+          "cross_reference_hi": "382.1581202006624453075618723033675596973302",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 1.1102230246251565e-16,
+          "upper_outward_slack": 1.3877787807814457e-16
+        },
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "641.841879799337554692",
+          "rational_hi": "641.841879799337554693",
+          "directed_lo": "641.84187979933755",
+          "directed_hi": "641.84187979933756",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "641.8418797993375546924381276966324403026698",
+          "cross_reference_hi": "641.8418797993375546924381276966324403026699",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 3.3306690738754696e-16,
+          "upper_outward_slack": 2.7755575615628914e-16
+        }
+      ],
+      "directed_consistent": true
+    },
+    {
+      "probe_id": "H-row-896",
+      "double_vs_longdouble_max_abs": 1.5023713199596375e-39,
+      "double_vs_longdouble_mean_abs": 5.4799851320298865e-41,
+      "directed_crosscheck": [],
+      "directed_consistent": true
+    },
+    {
+      "probe_id": "V-col-256",
+      "double_vs_longdouble_max_abs": 1.4322310698533514e-16,
+      "double_vs_longdouble_mean_abs": 1.1826267569326527e-17,
+      "directed_crosscheck": [
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "382.158120200662445307",
+          "rational_hi": "382.158120200662445308",
+          "directed_lo": "382.15812020066245",
+          "directed_hi": "382.15812020066245",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "382.1581202006624453075618723033675596973301",
+          "cross_reference_hi": "382.1581202006624453075618723033675596973302",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 1.1102230246251565e-16,
+          "upper_outward_slack": 1.3877787807814457e-16
+        },
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "641.841879799337554692",
+          "rational_hi": "641.841879799337554693",
+          "directed_lo": "641.84187979933755",
+          "directed_hi": "641.84187979933756",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "641.8418797993375546924381276966324403026698",
+          "cross_reference_hi": "641.8418797993375546924381276966324403026699",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 3.3306690738754696e-16,
+          "upper_outward_slack": 2.7755575615628914e-16
+        }
+      ],
+      "directed_consistent": true
+    },
+    {
+      "probe_id": "V-col-512",
+      "double_vs_longdouble_max_abs": 1.7755436877708863e-15,
+      "double_vs_longdouble_mean_abs": 4.5894000576605347e-16,
+      "directed_crosscheck": [
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "224.559421867035531998",
+          "rational_hi": "224.559421867035531999",
+          "directed_lo": "224.55942186703553",
+          "directed_hi": "224.55942186703553",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "224.5594218670355319983067768086347186880568",
+          "cross_reference_hi": "224.5594218670355319983067768086347186880569",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 8.3266726846886741e-17,
+          "upper_outward_slack": 6.9388939039072284e-17
+        },
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "799.440578132964468001",
+          "rational_hi": "799.440578132964468002",
+          "directed_lo": "799.44057813296447",
+          "directed_hi": "799.44057813296447",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "799.4405781329644680016932231913652813119431",
+          "cross_reference_hi": "799.4405781329644680016932231913652813119432",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 2.7755575615628914e-16,
+          "upper_outward_slack": 2.7755575615628914e-16
+        }
+      ],
+      "directed_consistent": true
+    },
+    {
+      "probe_id": "V-col-768",
+      "double_vs_longdouble_max_abs": 1.4322310698533514e-16,
+      "double_vs_longdouble_mean_abs": 1.1826267569326527e-17,
+      "directed_crosscheck": [
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "382.158120200662445307",
+          "rational_hi": "382.158120200662445308",
+          "directed_lo": "382.15812020066245",
+          "directed_hi": "382.15812020066245",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "382.1581202006624453075618723033675596973301",
+          "cross_reference_hi": "382.1581202006624453075618723033675596973302",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 1.1102230246251565e-16,
+          "upper_outward_slack": 1.3877787807814457e-16
+        },
+        {
+          "kind": "interior-crossing",
+          "rational_lo": "641.841879799337554692",
+          "rational_hi": "641.841879799337554693",
+          "directed_lo": "641.84187979933755",
+          "directed_hi": "641.84187979933756",
+          "cross_reference_precision": 40,
+          "cross_reference_lo": "641.8418797993375546924381276966324403026698",
+          "cross_reference_hi": "641.8418797993375546924381276966324403026699",
+          "directed_contains_exact": true,
+          "lower_outward_slack": 3.3306690738754696e-16,
+          "upper_outward_slack": 2.7755575615628914e-16
+        }
+      ],
+      "directed_consistent": true
+    }
+  ],
+  "interpretation": "Small differences here quantify floating-point rounding between two precisions for the SAME discrete scheme; they are not a bound on the PDE discretization or on the continuous solution."
+}

@@ -1,0 +1,245 @@
+{
+  "record": "grid-discretization-error",
+  "generated_utc": "2026-12-11T07:15:26Z",
+  "scope": "grid-convergence diagnostic for this solver round only",
+  "continuous_pde_guarantee": false,
+  "method": {
+    "method": "nested-grid refinement comparison: flagship N=nx*ny with spacing h vs coarse (nx/2)*(ny/2) with spacing 2h, same D/r and the same CFL safety factor (dt scales as h^2); fields compared at shared nested nodes; crossing positions recomputed independently on both grids with the exact rational PL engine. Richardson-style fine-error estimate assumes the second-order spatial truncation of the 5-point Laplacian (factor 1/(2^2-1)).",
+    "note": "The estimate is a diagnostic, not a rigorous error bound; forward Euler is first order in time and steep fronts reduce asymptotic convergence. Certificates themselves guarantee only the encoded piecewise-linear interpolation, never the continuous Fisher-KPP solution."
+  },
+  "fine_grid": 1048576,
+  "coarse_grid": 262144,
+  "fine_h": 1,
+  "coarse_h": 2,
+  "fine_dt": 0.625,
+  "coarse_dt": 2.5,
+  "fine_steps": 1280,
+  "coarse_steps": 320,
+  "fine_final_time": 800,
+  "coarse_final_time": 800,
+  "coarse_wall_seconds": 0.133388013,
+  "aggregate_max_abs_diff": 0.52419643354506418,
+  "aggregate_rms_diff": 0.093764649678806364,
+  "aggregate_richardson_max_estimate": 0.17473214451502139,
+  "per_probe": [
+    {
+      "probe_id": "H-row-256",
+      "nested_shared_nodes": true,
+      "shared_nodes": 512,
+      "max_abs_diff_fine_vs_coarse": 0.52356378989146035,
+      "rms_diff_fine_vs_coarse": 0.11796455118322347,
+      "richardson_fine_max_error_estimate_p2": 0.17452126329715345,
+      "richardson_fine_rms_error_estimate_p2": 0.039321517061074486,
+      "crossing_shifts": [
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "382.158120200662445308",
+          "coarse_center": "402.129604877767628249",
+          "center_shift_coordinate_units": 19.971484677105195
+        },
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "641.841879799337554693",
+          "coarse_center": "621.870395122232371752",
+          "center_shift_coordinate_units": 19.971484677105195
+        }
+      ],
+      "coarse_component_count": 2
+    },
+    {
+      "probe_id": "H-row-384",
+      "nested_shared_nodes": true,
+      "shared_nodes": 512,
+      "max_abs_diff_fine_vs_coarse": 0.52419643354506418,
+      "rms_diff_fine_vs_coarse": 0.083257676435139497,
+      "richardson_fine_max_error_estimate_p2": 0.17473214451502139,
+      "richardson_fine_rms_error_estimate_p2": 0.027752558811713166,
+      "crossing_shifts": [
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "255.064973877201095509",
+          "coarse_center": "264.936304346263543696",
+          "center_shift_coordinate_units": 9.8713304690624852
+        },
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "768.935026122798904492",
+          "coarse_center": "759.063695653736456305",
+          "center_shift_coordinate_units": 9.8713304690625137
+        }
+      ],
+      "coarse_component_count": 2
+    },
+    {
+      "probe_id": "H-row-512",
+      "nested_shared_nodes": true,
+      "shared_nodes": 512,
+      "max_abs_diff_fine_vs_coarse": 0.47016608341875638,
+      "rms_diff_fine_vs_coarse": 0.069282259815588332,
+      "richardson_fine_max_error_estimate_p2": 0.15672202780625213,
+      "richardson_fine_rms_error_estimate_p2": 0.023094086605196112,
+      "crossing_shifts": [
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "224.559421867035531999",
+          "coarse_center": "232.256138915229883775",
+          "center_shift_coordinate_units": 7.6967170481943583
+        },
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "799.440578132964468002",
+          "coarse_center": "791.743861084770116226",
+          "center_shift_coordinate_units": 7.6967170481943867
+        }
+      ],
+      "coarse_component_count": 2
+    },
+    {
+      "probe_id": "H-row-640",
+      "nested_shared_nodes": true,
+      "shared_nodes": 512,
+      "max_abs_diff_fine_vs_coarse": 0.52419643354506418,
+      "rms_diff_fine_vs_coarse": 0.083257676435139497,
+      "richardson_fine_max_error_estimate_p2": 0.17473214451502139,
+      "richardson_fine_rms_error_estimate_p2": 0.027752558811713166,
+      "crossing_shifts": [
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "255.064973877201095509",
+          "coarse_center": "264.936304346263543696",
+          "center_shift_coordinate_units": 9.8713304690624852
+        },
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "768.935026122798904492",
+          "coarse_center": "759.063695653736456305",
+          "center_shift_coordinate_units": 9.8713304690625137
+        }
+      ],
+      "coarse_component_count": 2
+    },
+    {
+      "probe_id": "H-row-768",
+      "nested_shared_nodes": true,
+      "shared_nodes": 512,
+      "max_abs_diff_fine_vs_coarse": 0.52356378989146035,
+      "rms_diff_fine_vs_coarse": 0.11796455118322347,
+      "richardson_fine_max_error_estimate_p2": 0.17452126329715345,
+      "richardson_fine_rms_error_estimate_p2": 0.039321517061074486,
+      "crossing_shifts": [
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "382.158120200662445308",
+          "coarse_center": "402.129604877767628249",
+          "center_shift_coordinate_units": 19.971484677105195
+        },
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "641.841879799337554693",
+          "coarse_center": "621.870395122232371752",
+          "center_shift_coordinate_units": 19.971484677105195
+        }
+      ],
+      "coarse_component_count": 2
+    },
+    {
+      "probe_id": "H-row-896",
+      "nested_shared_nodes": true,
+      "shared_nodes": 512,
+      "max_abs_diff_fine_vs_coarse": 2.0317886516529439e-24,
+      "rms_diff_fine_vs_coarse": 3.9770226960408405e-25,
+      "richardson_fine_max_error_estimate_p2": 6.772628838843146e-25,
+      "richardson_fine_rms_error_estimate_p2": 1.3256742320136136e-25,
+      "crossing_shifts": [],
+      "coarse_component_count": 0
+    },
+    {
+      "probe_id": "V-col-256",
+      "nested_shared_nodes": true,
+      "shared_nodes": 512,
+      "max_abs_diff_fine_vs_coarse": 0.52356378989146035,
+      "rms_diff_fine_vs_coarse": 0.11796455118322347,
+      "richardson_fine_max_error_estimate_p2": 0.17452126329715345,
+      "richardson_fine_rms_error_estimate_p2": 0.039321517061074486,
+      "crossing_shifts": [
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "382.158120200662445308",
+          "coarse_center": "402.129604877767628249",
+          "center_shift_coordinate_units": 19.971484677105195
+        },
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "641.841879799337554693",
+          "coarse_center": "621.870395122232371752",
+          "center_shift_coordinate_units": 19.971484677105195
+        }
+      ],
+      "coarse_component_count": 2
+    },
+    {
+      "probe_id": "V-col-512",
+      "nested_shared_nodes": true,
+      "shared_nodes": 512,
+      "max_abs_diff_fine_vs_coarse": 0.47016608341875638,
+      "rms_diff_fine_vs_coarse": 0.069282259815588332,
+      "richardson_fine_max_error_estimate_p2": 0.15672202780625213,
+      "richardson_fine_rms_error_estimate_p2": 0.023094086605196112,
+      "crossing_shifts": [
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "224.559421867035531999",
+          "coarse_center": "232.256138915229883775",
+          "center_shift_coordinate_units": 7.6967170481943583
+        },
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "799.440578132964468002",
+          "coarse_center": "791.743861084770116226",
+          "center_shift_coordinate_units": 7.6967170481943867
+        }
+      ],
+      "coarse_component_count": 2
+    },
+    {
+      "probe_id": "V-col-768",
+      "nested_shared_nodes": true,
+      "shared_nodes": 512,
+      "max_abs_diff_fine_vs_coarse": 0.52356378989146035,
+      "rms_diff_fine_vs_coarse": 0.11796455118322347,
+      "richardson_fine_max_error_estimate_p2": 0.17452126329715345,
+      "richardson_fine_rms_error_estimate_p2": 0.039321517061074486,
+      "crossing_shifts": [
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "382.158120200662445308",
+          "coarse_center": "402.129604877767628249",
+          "center_shift_coordinate_units": 19.971484677105195
+        },
+        {
+          "fine_kind": "interior-crossing",
+          "coarse_kind": "interior-crossing",
+          "fine_center": "641.841879799337554693",
+          "coarse_center": "621.870395122232371752",
+          "center_shift_coordinate_units": 19.971484677105195
+        }
+      ],
+      "coarse_component_count": 2
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "engine": "rational",
+  "accepted": 9,
+  "rejected": 0,
+  "verdicts": [
+    {
+      "probe_id": "H-row-256",
+      "status": "accepted"
+    },
+    {
+      "probe_id": "H-row-384",
+      "status": "accepted"
+    },
+    {
+      "probe_id": "H-row-512",
+      "status": "accepted"
+    },
+    {
+      "probe_id": "H-row-640",
+      "status": "accepted"
+    },
+    {
+      "probe_id": "H-row-768",
+      "status": "accepted"
+    },
+    {
+      "probe_id": "H-row-896",
+      "status": "accepted"
+    },
+    {
+      "probe_id": "V-col-256",
+      "status": "accepted"
+    },
+    {
+      "probe_id": "V-col-512",
+      "status": "accepted"
+    },
+    {
+      "probe_id": "V-col-768",
+      "status": "accepted"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "format": "fkpp-crossing-cert",
+  "schema_version": "1.0",
+  "cert_id": "EDGE-E1-PLATEAU",
+  "probe_id": "E1-plateau",
+  "probe_line": {
+    "id": "E1-plateau",
+    "parameterization": "arc_length",
+    "coordinate_unit": "unit-interval",
+    "coordinates": [
+      "0",
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4",
+      "0.5",
+      "0.6",
+      "0.7",
+      "0.8",
+      "0.9",
+      "1"
+    ],
+    "values": [
+      "0.1",
+      "0.2",
+      "0.4",
+      "0.5",
+      "0.5",
+      "0.5",
+      "0.5",
+      "0.4",
+      "0.3",
+      "0.2",
+      "0.1"
+    ]
+  },
+  "interpolation": {
+    "spec": "piecewise-linear-v1",
+    "piecewise": true,
+    "rule": "On each closed interval [x_i,x_{i+1}], f(x)=v_i+(v_{i+1}-v_i)*(x-x_i)/(x_{i+1}-x_i); level set {x:f(x)=theta}; consecutive samples equal to theta form closed plateau components.",
+    "arithmetic": "exact decimal/rational recomputation in the verifier"
+  },
+  "metric": {
+    "name": "edge-fixture",
+    "version": "v1",
+    "threshold": "0.5",
+    "threshold_encoding": "decimal-exact-string",
+    "adjudication": "certificate-embedded-threshold-pinned"
+  },
+  "enclosures": [
+    {
+      "id": "C1",
+      "lo": "0.300000000000000000",
+      "hi": "0.600000000000000000"
+    }
+  ],
+  "claim": {
+    "scope": "discrete-interpolation-only",
+    "continuous_pde_guarantee": false,
+    "statement": "This certificate encloses threshold intersections of the declared piecewise-linear interpolation of the encoded discrete samples only. It is NOT an error bound or accuracy guarantee for the solution of the continuous Fisher-KPP partial differential equation."
+  },
+  "checksum": "1d20716d17cee98f0f2588b12720a7cd0f405d48a421d484d2b53913d0abf6be"
+}

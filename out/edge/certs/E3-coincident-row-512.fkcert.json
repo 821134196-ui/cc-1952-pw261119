@@ -1,0 +1,59 @@
+{
+  "format": "fkpp-crossing-cert",
+  "schema_version": "1.0",
+  "cert_id": "EDGE-E3-COINCIDENT-ROW-512",
+  "probe_id": "E3-coincident-row-512",
+  "probe_line": {
+    "id": "E3-coincident-row-512",
+    "parameterization": "arc_length",
+    "coordinate_unit": "unit-interval",
+    "coordinates": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "values": [
+      "0.0",
+      "0.1",
+      "0.2",
+      "0.4",
+      "0.5",
+      "0.6",
+      "0.8",
+      "0.9",
+      "1.0"
+    ]
+  },
+  "interpolation": {
+    "spec": "piecewise-linear-v1",
+    "piecewise": true,
+    "rule": "On each closed interval [x_i,x_{i+1}], f(x)=v_i+(v_{i+1}-v_i)*(x-x_i)/(x_{i+1}-x_i); level set {x:f(x)=theta}; consecutive samples equal to theta form closed plateau components.",
+    "arithmetic": "exact decimal/rational recomputation in the verifier"
+  },
+  "metric": {
+    "name": "edge-fixture",
+    "version": "v1",
+    "threshold": "0.5",
+    "threshold_encoding": "decimal-exact-string",
+    "adjudication": "certificate-embedded-threshold-pinned"
+  },
+  "enclosures": [
+    {
+      "id": "C1",
+      "lo": "4.000000000000000000",
+      "hi": "4.000000000000000000"
+    }
+  ],
+  "claim": {
+    "scope": "discrete-interpolation-only",
+    "continuous_pde_guarantee": false,
+    "statement": "This certificate encloses threshold intersections of the declared piecewise-linear interpolation of the encoded discrete samples only. It is NOT an error bound or accuracy guarantee for the solution of the continuous Fisher-KPP partial differential equation."
+  },
+  "checksum": "14577439f65542d4f4596b10572add17c6e8c55465a060df6ca5f824bceefa82"
+}
